@@ -1,0 +1,225 @@
+[
+    {
+        "coord": {
+            "lon": 120.966,
+            "lat": 14.6206
+        },
+        "weather": [
+            {
+                "id": 802,
+                "main": "Clouds",
+                "description": "scattered clouds",
+                "icon": "03d"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 303.24,
+            "feels_like": 309.7,
+            "temp_min": 302.65,
+            "temp_max": 303.25,
+            "pressure": 1008,
+            "humidity": 75,
+            "sea_level": 1008,
+            "grnd_level": 1010
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 3.6,
+            "deg": 120
+        },
+        "clouds": {
+            "all": 40
+        },
+        "dt": 1767251383,
+        "sys": {
+            "type": 2,
+            "id": 2008256,
+            "country": "PH",
+            "sunrise": 1767219662,
+            "sunset": 1767260255
+        },
+        "timezone": 28800,
+        "id": 1701668,
+        "name": "Manila",
+        "cod": 200
+    },
+    {
+        "coord": {
+            "lon": 121.0583,
+            "lat": 13.7565
+        },
+        "weather": [
+            {
+                "id": 804,
+                "main": "Clouds",
+                "description": "overcast clouds",
+                "icon": "04d"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 302.11,
+            "feels_like": 306.35,
+            "temp_min": 302.11,
+            "temp_max": 302.11,
+            "pressure": 1007,
+            "humidity": 73,
+            "sea_level": 1007,
+            "grnd_level": 997
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 2.85,
+            "deg": 121,
+            "gust": 3.52
+        },
+        "clouds": {
+            "all": 87
+        },
+        "dt": 1767251383,
+        "sys": {
+            "country": "PH",
+            "sunrise": 1767219546,
+            "sunset": 1767260326
+        },
+        "timezone": 28800,
+        "id": 1726280,
+        "name": "Batangas",
+        "cod": 200
+    },
+    {
+        "coord": {
+            "lon": 121.2434,
+            "lat": 14.1751
+        },
+        "weather": [
+            {
+                "id": 803,
+                "main": "Clouds",
+                "description": "broken clouds",
+                "icon": "04d"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 302.05,
+            "feels_like": 306.21,
+            "temp_min": 302.05,
+            "temp_max": 302.05,
+            "pressure": 1008,
+            "humidity": 73,
+            "sea_level": 1008,
+            "grnd_level": 995
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 3.57,
+            "deg": 73,
+            "gust": 4
+        },
+        "clouds": {
+            "all": 82
+        },
+        "dt": 1767251383,
+        "sys": {
+            "country": "PH",
+            "sunrise": 1767219547,
+            "sunset": 1767260237
+        },
+        "timezone": 28800,
+        "id": 1705536,
+        "name": "Los Ba\u00f1os",
+        "cod": 200
+    },
+    {
+        "coord": {
+            "lon": 120.8966,
+            "lat": 14.4791
+        },
+        "weather": [
+            {
+                "id": 802,
+                "main": "Clouds",
+                "description": "scattered clouds",
+                "icon": "03d"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 303.07,
+            "feels_like": 308.72,
+            "temp_min": 302.64,
+            "temp_max": 303.25,
+            "pressure": 1007,
+            "humidity": 73,
+            "sea_level": 1007,
+            "grnd_level": 1008
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 3.6,
+            "deg": 120
+        },
+        "clouds": {
+            "all": 40
+        },
+        "dt": 1767251383,
+        "sys": {
+            "type": 1,
+            "id": 8160,
+            "country": "PH",
+            "sunrise": 1767219663,
+            "sunset": 1767260287
+        },
+        "timezone": 28800,
+        "id": 1717641,
+        "name": "Cavite City",
+        "cod": 200
+    },
+    {
+        "coord": {
+            "lon": 123.8854,
+            "lat": 10.3157
+        },
+        "weather": [
+            {
+                "id": 803,
+                "main": "Clouds",
+                "description": "broken clouds",
+                "icon": "04d"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 302.97,
+            "feels_like": 306.03,
+            "temp_min": 302.97,
+            "temp_max": 302.97,
+            "pressure": 1008,
+            "humidity": 62,
+            "sea_level": 1008,
+            "grnd_level": 989
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 3.09,
+            "deg": 50
+        },
+        "clouds": {
+            "all": 75
+        },
+        "dt": 1767251383,
+        "sys": {
+            "type": 1,
+            "id": 8187,
+            "country": "PH",
+            "sunrise": 1767218502,
+            "sunset": 1767260013
+        },
+        "timezone": 28800,
+        "id": 1717512,
+        "name": "Cebu City",
+        "cod": 200
+    }
+]

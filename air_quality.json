@@ -1,0 +1,172 @@
+[
+    {
+        "status": "success",
+        "data": {
+            "city": "Manila",
+            "state": "National Capital Region",
+            "country": "Philippines",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.9822,
+                    14.6042
+                ]
+            },
+            "current": {
+                "pollution": {
+                    "ts": "2026-01-01T06:00:00.000Z",
+                    "aqius": 61,
+                    "mainus": "p2",
+                    "aqicn": 20,
+                    "maincn": "p2"
+                },
+                "weather": {
+                    "ts": "2026-01-01T07:00:00.000Z",
+                    "ic": "03d",
+                    "hu": 74,
+                    "pr": 1008,
+                    "tp": 30,
+                    "wd": 100,
+                    "ws": 3.09,
+                    "heatIndex": 36
+                }
+            }
+        }
+    },
+    {
+        "status": "success",
+        "data": {
+            "city": "Batangas",
+            "state": "Calabarzon",
+            "country": "Philippines",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.1759898,
+                    14.0147347
+                ]
+            },
+            "current": {
+                "pollution": {
+                    "ts": "2026-01-01T07:00:00.000Z",
+                    "aqius": 44,
+                    "mainus": "p2",
+                    "aqicn": 11,
+                    "maincn": "p2"
+                },
+                "weather": {
+                    "ts": "2026-01-01T07:00:00.000Z",
+                    "ic": "04d",
+                    "hu": 76,
+                    "pr": 1008,
+                    "tp": 27,
+                    "wd": 45,
+                    "ws": 1.17,
+                    "heatIndex": 29
+                }
+            }
+        }
+    },
+    {
+        "status": "success",
+        "data": {
+            "city": "Los Banos",
+            "state": "Calabarzon",
+            "country": "Philippines",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    121.24181,
+                    14.17025
+                ]
+            },
+            "current": {
+                "pollution": {
+                    "ts": "2026-01-01T06:00:00.000Z",
+                    "aqius": 11,
+                    "mainus": "p2",
+                    "aqicn": 3,
+                    "maincn": "p2"
+                },
+                "weather": {
+                    "ts": "2026-01-01T07:00:00.000Z",
+                    "ic": "04d",
+                    "hu": 73,
+                    "pr": 1008,
+                    "tp": 28,
+                    "wd": 73,
+                    "ws": 3.57,
+                    "heatIndex": 31
+                }
+            }
+        }
+    },
+    {
+        "status": "success",
+        "data": {
+            "city": "Imus",
+            "state": "Calabarzon",
+            "country": "Philippines",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    120.93667,
+                    14.42972
+                ]
+            },
+            "current": {
+                "pollution": {
+                    "ts": "2026-01-01T07:00:00.000Z",
+                    "aqius": 6,
+                    "mainus": "p2",
+                    "aqicn": 1,
+                    "maincn": "p2"
+                },
+                "weather": {
+                    "ts": "2026-01-01T07:00:00.000Z",
+                    "ic": "03d",
+                    "hu": 74,
+                    "pr": 1008,
+                    "tp": 29,
+                    "wd": 120,
+                    "ws": 3.6,
+                    "heatIndex": 33
+                }
+            }
+        }
+    },
+    {
+        "status": "success",
+        "data": {
+            "city": "Cebu City",
+            "state": "Central Visayas",
+            "country": "Philippines",
+            "location": {
+                "type": "Point",
+                "coordinates": [
+                    123.89071,
+                    10.31672
+                ]
+            },
+            "current": {
+                "pollution": {
+                    "ts": "2026-01-01T06:00:00.000Z",
+                    "aqius": 48,
+                    "mainus": "p2",
+                    "aqicn": 13,
+                    "maincn": "p2"
+                },
+                "weather": {
+                    "ts": "2026-01-01T07:00:00.000Z",
+                    "ic": "04d",
+                    "hu": 62,
+                    "pr": 1008,
+                    "tp": 30,
+                    "wd": 40,
+                    "ws": 3.6,
+                    "heatIndex": 33
+                }
+            }
+        }
+    }
+]
