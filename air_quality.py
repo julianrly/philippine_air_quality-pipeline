@@ -6,7 +6,7 @@ import json
 
 
 def returnCityData(lat, lon):
-    url = f"http://api.airvisual.com/v2/nearest_city?lat={lat}&lon={lon}&key=f6dd2d60-640d-4516-a5e7-eb62ad899be4"
+    url = f"http://api.airvisual.com/v2/nearest_city?lat={lat}&lon={lon}&key="
     data = requests.get(url).json()
     
     return data

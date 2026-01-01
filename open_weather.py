@@ -4,7 +4,7 @@ import requests
 from air_quality import locations
 
 def returnWeatherData(lat, lon):
-    url = f'https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid=374e01128047d390e13e465b31c071e8'
+    url = f'https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid='
     data = requests.get(url).json()
     return data
 
